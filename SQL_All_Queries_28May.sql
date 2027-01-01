@@ -5,18 +5,18 @@ Project: Bookstore Sales Analysis - SQL Script
 Author: Ankita
 Date: 28 May 2026  
 Database: SQLite | Schema: Books, Customers, Sales
-Purpose: Deloitte DA Portfolio Project 1 - Business Insights
-Total Queries: 6 | Status: Complete
+Purpose: Business Insights
+Total Queries: 7 | Status: Complete
 
 
 KEY BUSINESS INSIGHTS - 28 MAY 2026
 
-1. TOP MONTH: 2024-01 generated ₹2397 revenue. Q1 stronger than Q2.
+1. TOP MONTH: 2024-01 generated ₹2397 in revenue. Q1 stronger than Q2.
    Action: Stock up in Dec for Jan peak.
 
 2. #1 CUSTOMER: Ananya Das, Kolkata, ₹1948 total spend. 
    Top 5 customers = 4 from Kolkata. 
-   Action: Kolkata is VIP city. Run targeted campaign.
+   Action: Kolkata is a VIP city. Run a targeted campaign.
 
 3. DISCOUNT VERDICT: High discount ≠ high volume. 
    History avg 50% discount → 1.0 qty. Self-Help 18.75% → highest revenue.
