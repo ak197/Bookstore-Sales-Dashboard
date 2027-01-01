@@ -1,0 +1,13 @@
+CustomerID,Name,City,Age,Gender,SignupDate
+C001,Rohit Sharma,Kolkata,28,M,2023-01-15
+C002,Ananya Das,Kolkata,24,F,2023-02-20
+C003,Arjun Mehta,Delhi,35,M,2022-11-05
+C004,Priya Roy,Kolkata,31,F,2023-03-12
+C005,Vikash Singh,Mumbai,29,M,2023-01-30
+C006,Sneha Gupta,Kolkata,26,F,2023-04-18
+C007,Karan Verma,Bangalore,33,M,2022-12-22
+C008,Riya Sen,Kolkata,22,F,2023-05-01
+C009,Amit Patel,Ahmedabad,40,M,2022-10-10
+C010,Neha Kapoor,Delhi,27,F,2023-02-08
+C011,Debashis Chatterjee,Kolkata,45,M,2022-09-15
+C012,Ishita Nair,Chennai,30,F,2023-03-25

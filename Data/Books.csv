@@ -1,0 +1,16 @@
+BookID,Title,Author,Genre,Price,PublishedYear
+B001,The Alchemist,Paulo Coelho,Fiction,299,1988
+B002,Atomic Habits,James Clear,Self-Help,450,2018
+B003,Sapiens,Yuval Noah Harari,History,599,2011
+B004,Harry Potter 1,J.K. Rowling,Fantasy,399,1997
+B005,Ikigai,Hector Garcia,Self-Help,350,2016
+B006,The Psychology of Money,Morgan Housel,Finance,399,2020
+B007,A Brief History of Time,Stephen Hawking,Science,499,1988
+B008,1984,George Orwell,Fiction,299,1949
+B009,Rich Dad Poor Dad,Robert Kiyosaki,Finance,350,1997
+B010,The Hobbit,J.R.R. Tolkien,Fantasy,349,1937
+B011,Deep Work,Cal Newport,Self-Help,450,2016
+B012,Thinking Fast and Slow,Daniel Kahneman,Psychology,599,2011
+B013,Dune,Frank Herbert,Science Fiction,499,1965
+B014,To Kill a Mockingbird,Harper Lee,Fiction,349,1960
+B015,Zero to One,Peter Thiel,Business,399,2014
